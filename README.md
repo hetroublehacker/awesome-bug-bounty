@@ -11,6 +11,7 @@ A comprehensive curated list of Bug Bounty Programs and write-ups from the Bug B
   - [Scanning & Fuzzing](#scanning--fuzzing)
   - [Exploitation & Payloads](#exploitation--payloads)
   - [Wordlists](#wordlists)
+  - [Recon Frameworks](#recon-frameworks)
 - [Burp Suite & Caido Extensions](#burp-suite--caido-extensions)
 - [Modern Topic Resources](#modern-topic-resources)
   - [API Security](#api-security)
@@ -108,6 +109,14 @@ A comprehensive curated list of Bug Bounty Programs and write-ups from the Bug B
 - [SecLists](https://github.com/danielmiessler/SecLists) - The de facto wordlist collection for security testers.
 - [Assetnote Wordlists](https://wordlists.assetnote.io/) - High-signal, regularly refreshed wordlists.
 - [Jhaddix all.txt](https://gist.github.com/jhaddix/86a06c5dc309d08580a018c66354a056) - Classic merged DNS wordlist.
+
+#### Recon Frameworks
+- [reconftw](https://github.com/six2dez/reconftw) - All-in-one automated recon framework chaining dozens of tools.
+- [Osmedeus](https://github.com/j3ssie/osmedeus) - Workflow engine for offensive security with reusable scan modules.
+- [Axiom](https://github.com/pry0cc/axiom) - Dynamic, distributed cloud infrastructure for offensive operations.
+- [Sn1per](https://github.com/1N3/Sn1per) - Automated pentesting framework with attack-surface management.
+- [bbot](https://github.com/blacklanternsecurity/bbot) - Recursive OSINT and recon framework with a large module ecosystem.
+- [Nemesis](https://github.com/SpecterOps/Nemesis) - Offensive data-enrichment and analysis pipeline by SpecterOps.
 
 ### Burp Suite & Caido Extensions
 - [Burp Suite](https://portswigger.net/burp) - The de-facto web testing proxy. Community is free, Pro is paid.
